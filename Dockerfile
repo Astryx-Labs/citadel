@@ -2,7 +2,7 @@
 # FIPS Go image; runs on the distroless FIPS base image as nonroot (65532).
 ARG NODE_IMAGE=node:22-bookworm-slim
 ARG GO_IMAGE=ghcr.io/worlddrknss/debian-fips-go:1.27.1
-ARG BASE_IMAGE=ghcr.io/worlddrknss/debian-fips-base:3.5.4-pqc
+ARG BASE_IMAGE=ghcr.io/worlddrknss/debian-fips-base:3.5.9
 
 # The web console is built here, from source, so an image can never ship a
 # stale UI.
