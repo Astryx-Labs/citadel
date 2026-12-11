@@ -331,10 +331,15 @@ Release images are signed keylessly with Sigstore from the release workflow
 and carry an SBOM and build provenance. Verify before deploying:
 
 ```bash
-cosign verify ghcr.io/worlddrknss/citadel:<tag> \
-  --certificate-identity-regexp 'https://github.com/worlddrknss/citadel/.github/workflows/release-image.yaml@.*' \
+cosign verify ghcr.io/astryx-labs/citadel:<tag> \
+  --certificate-identity-regexp 'https://github.com/Astryx-Labs/citadel/.github/workflows/release-image.yaml@.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
+
+Images up to and including 2.7.0 were published before the repository moved
+to the Astryx-Labs organization. They live at `ghcr.io/worlddrknss/citadel`
+and are signed with the identity
+`https://github.com/worlddrknss/citadel/.github/workflows/release-image.yaml@.*`.
 
 Use the digest from the output for `image.digest` so the cluster runs exactly
 the image you verified. To enforce this in the cluster, use an admission

@@ -18,7 +18,7 @@ fullnameOverride: ""
 image:
   # -- Container image. Release images are signed with Sigstore cosign;
   # verify them before use (docs/deployment.md, "Verifying the image").
-  repository: ghcr.io/worlddrknss/citadel
+  repository: ghcr.io/astryx-labs/citadel
   # -- Image tag. Defaults to the chart's appVersion.
   tag: ""
   # -- Image digest (sha256:...). When set it is used instead of the tag,

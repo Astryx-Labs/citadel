@@ -31,7 +31,7 @@ services:
     networks: [backend]
 
   citadel:
-    image: ghcr.io/worlddrknss/citadel:${CITADEL_TAG:-2.0.0}
+    image: ghcr.io/astryx-labs/citadel:${CITADEL_TAG:-2.0.0}
     restart: unless-stopped
     depends_on:
       postgres:
