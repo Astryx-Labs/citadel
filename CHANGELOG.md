@@ -6,6 +6,20 @@ All notable changes to Citadel are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.7.1] - 2026-12-11
+
+### Changed
+
+- The repository moved to the Astryx-Labs GitHub organization
+  (`github.com/Astryx-Labs/citadel`). Old GitHub URLs redirect; the Go module
+  path and the npm package name are unchanged.
+- Release images are now published to `ghcr.io/astryx-labs/citadel` and signed
+  with the `Astryx-Labs/citadel` workflow identity. The Helm chart and Compose
+  file default to the new path; 2.7.0 and earlier stay at
+  `ghcr.io/worlddrknss/citadel`.
+- Builds use the `debian-fips-go:1.27.4` builder image; the `1.27.1` tag is no
+  longer published.
+
 ## [2.7.0] - 2026-11-28
 
 ### Added

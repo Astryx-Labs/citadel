@@ -1,7 +1,7 @@
 # Built with the Go Cryptographic Module (GOFIPS140=certified, CMVP #5247) on the
 # FIPS Go image; runs on the distroless FIPS base image as nonroot (65532).
 ARG NODE_IMAGE=node:22-bookworm-slim
-ARG GO_IMAGE=ghcr.io/worlddrknss/debian-fips-go:1.27.1
+ARG GO_IMAGE=ghcr.io/worlddrknss/debian-fips-go:1.27.4
 ARG BASE_IMAGE=ghcr.io/worlddrknss/debian-fips-base:3.5.9
 
 # The web console is built here, from source, so an image can never ship a
