@@ -6,6 +6,21 @@ All notable changes to Citadel are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.7.2] - 2026-12-12
+
+### Security
+
+- Built with Go 1.27.5, which fixes GO-2026-7037, GO-2026-7038, GO-2026-7039,
+  GO-2026-7049, GO-2026-7051 and GO-2026-7052 in `net/http`, its HTTP/2
+  implementation, `encoding/json` and `mime/multipart`. 2.7.1 was built with
+  Go 1.27.4.
+
+### Changed
+
+- Builder and runtime base images now come from `ghcr.io/astryx-labs/`
+  (`debian-fips-go`, `debian-fips-base`); the `ghcr.io/worlddrknss/` copies no
+  longer receive updates.
+
 ## [2.7.1] - 2026-12-11
 
 ### Changed
